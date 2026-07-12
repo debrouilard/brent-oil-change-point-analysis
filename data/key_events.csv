@@ -1,0 +1,19 @@
+Date,Event,Category,Region,Expected_Impact,Description
+1990-08-02,Iraq Invades Kuwait,Geopolitical,Middle East,Large Increase,Gulf War begins causing major supply concerns
+1997-07-02,Asian Financial Crisis,Economic,Asia,Decrease,Sharp decline in oil demand across Asian economies
+2001-09-11,September 11 Attacks,Geopolitical,United States,Decrease,Global uncertainty reduced travel and fuel demand
+2003-03-20,Iraq War Begins,Geopolitical,Middle East,Increase,Concerns over oil supply disruptions
+2008-09-15,Global Financial Crisis,Economic,Global,Large Decrease,Collapse in global demand and commodity prices
+2010-12-17,Arab Spring Begins,Geopolitical,Middle East and North Africa,Increase,Political instability across oil-producing nations
+2011-02-15,Libyan Civil War,Geopolitical,Libya,Increase,Oil production disruptions significantly affected prices
+2012-01-23,European Union Iran Oil Embargo,Sanctions,Iran,Increase,Restrictions on Iranian oil exports tightened supply
+2014-11-27,OPEC Declines Production Cut,OPEC,Global,Large Decrease,OPEC maintained production leading to oil price collapse
+2016-11-30,OPEC Production Cut Agreement,OPEC,Global,Increase,OPEC and partners agreed to reduce oil output
+2018-05-08,US Withdraws from Iran Nuclear Deal,Sanctions,Iran,Increase,Renewed sanctions reduced expected oil supply
+2020-03-06,OPEC Plus Negotiation Breakdown,OPEC,Global,Large Decrease,Saudi Arabia and Russia price war triggered market collapse
+2020-03-11,COVID-19 Declared Pandemic,Economic,Global,Extreme Decrease,Worldwide lockdowns sharply reduced oil demand
+2020-04-12,OPEC Plus Historic Production Cut,OPEC,Global,Increase,Historic production cuts stabilized oil markets
+2021-01-05,Saudi Arabia Voluntary Production Cut,OPEC,Saudi Arabia,Increase,Saudi Arabia announced additional production reductions
+2022-02-24,Russia Invades Ukraine,Geopolitical,Europe,Large Increase,Supply fears caused significant oil price increases
+2022-03-08,US Bans Russian Oil Imports,Sanctions,United States,Increase,Trade restrictions intensified supply concerns
+2022-10-05,OPEC Plus Production Cut,OPEC,Global,Increase,OPEC+ announced major production cuts to support prices

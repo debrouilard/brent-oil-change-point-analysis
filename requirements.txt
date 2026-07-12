@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scipy
+seaborn
+statsmodels
+scikit-learn
+pymc
+arviz
+jupyter
+notebook
+plotly
+python-dateutil
+tqdm
+pytest
